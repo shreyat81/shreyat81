@@ -11,20 +11,56 @@
 
 ## 🧰 Tech Stack
 
-**Languages and Frameworks:** TypeScript · JavaScript · Python · C++ · SQL · Node.js · Express · Angular · React · Next.js · FastAPI · Flask
+<table>
+  <tr>
+    <td><b>Generative AI</b></td>
+    <td><code>Voice&nbsp;Agents</code> <code>Multi-Agent&nbsp;Systems</code> <code>MCP</code> <code>Tool&nbsp;Calling</code> <code>OpenAI&nbsp;Agents&nbsp;SDK</code> <code>LiteLLM</code> <code>OpenRouter</code> <code>LangGraph</code> <code>LangChain</code> <code>Advanced&nbsp;RAG</code> <code>Vectorless&nbsp;RAG</code> <code>Reranking</code> <code>Structured&nbsp;Outputs</code></td>
+  </tr>
+  <tr>
+    <td><b>Models & Voice</b></td>
+    <td><code>GPT-5.x</code> <code>Claude&nbsp;4.x</code> <code>Gemini&nbsp;3.x</code> <code>Hugging&nbsp;Face</code> <code>YOLOv8</code> <code>MediaPipe</code> <code>Deepgram&nbsp;Nova&nbsp;/&nbsp;Flux</code> <code>Sonic&nbsp;TTS</code></td>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><code>TypeScript</code> <code>JavaScript</code> <code>Python</code> <code>C++</code></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><code>Node.js</code> <code>Express</code> <code>FastAPI</code> <code>Flask</code> <code>Jest</code></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><code>Angular</code> <code>React</code> <code>Next.js</code></td>
+  </tr>
+  <tr>
+    <td><b>ML</b></td>
+    <td><code>PyTorch</code> <code>TensorFlow</code> <code>Scikit-learn</code> <code>OpenCV</code></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><code>MongoDB</code> <code>Redis</code> <code>PostgreSQL</code> <code>Elasticsearch</code> <code>Pinecone</code></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td><code>Docker</code> <code>Kubernetes</code> <code>AWS&nbsp;ECS</code> <code>Azure&nbsp;Data&nbsp;Factory</code> <code>GitLab&nbsp;CI/CD</code> <code>Git</code></td>
+  </tr>
+</table>
 
-**Generative AI (what I use daily at BotPenguin):** Voice Agents · Multi-Agent Systems · Tool Calling · MCP · OpenAI Agents SDK · LiteLLM · OpenRouter · GPT-5.x · Claude 4.x · Gemini 3.x · Structured Outputs · Advanced RAG · Vectorless RAG (PageIndex) · Embeddings · Reranking · LangChain · LangGraph · Deepgram Nova/Flux STT · Sonic TTS
+<details>
+  <summary><b>🔌 Integrations I've built for BotPenguin agents</b> (Angular + Node.js)</summary>
+  <br />
 
-**Machine Learning:** PyTorch · TensorFlow · Hugging Face Transformers · Scikit-learn · OpenCV · YOLOv8 · MediaPipe
+  | Category | Integrations |
+  |---|---|
+  | Knowledge | Notion · Dropbox · Google Drive |
+  | Support | Zendesk · Zoho Desk · Freshdesk |
+  | CRM & Scheduling | HubSpot · Pipedrive · Autopilot CRM · Calendly · Acuity |
+  | Payments | Stripe · Worldpay · PayFast · Mercado Pago |
+  | Marketing | Facebook Pixel / Meta Conversions API · Zapier |
 
-**Integrations (Angular + Node.js):** Notion · Dropbox · Google Drive · Zendesk · Zoho Desk · Freshdesk · HubSpot · Calendly · Facebook Pixel / Meta CAPI · Stripe · Worldpay · PayFast · Mercado Pago
+</details>
 
-**Data and DevOps:** MongoDB · Redis · Pinecone · Elasticsearch · PostgreSQL · Jest · Docker · Kubernetes · AWS ECS · GitLab CI/CD · Azure Data Factory
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,nodejs,express,angular,react,nextjs,fastapi,flask,mongodb,redis,postgres,elasticsearch,pytorch,tensorflow,opencv,docker,kubernetes,aws,azure,gitlab,git" alt="Tech stack icons" />
-</p>
-
+---
 ---
 
 ## 🚀 Featured Projects
